@@ -1,4 +1,4 @@
-public class SaleItem {
+public class OrderItem {
     private int itemId;
     private int saleId;
     private int productId;
@@ -6,11 +6,11 @@ public class SaleItem {
     private int quantity;
     private double subtotal;
 
-    public SaleItem(int productId, String productName, int quantity, double price) {
+    public OrderItem(int productId, String productName, int quantity, double price) {
         this.productId = productId;
         this.productName = productName;
         this.quantity = quantity;
-        // Auto compute subtotal - hindi na mano-mano
+  
         this.subtotal = quantity * price;
     }
 
